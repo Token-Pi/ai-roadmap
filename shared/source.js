@@ -145,6 +145,7 @@ window.ALP_SOURCE = {
               "mcp-docs",
               "hf-mcp-course",
               "hf-agents-course",
+              "hf-training-agents-course",
               "mcp-servers"
             ],
             "build": [
@@ -1498,6 +1499,28 @@ window.ALP_SOURCE = {
         "status": "200",
         "final_url": "https://huggingface.co/learn/agents-course/unit0/introduction",
         "checked_at": "2026-11-18"
+      }
+    },
+    "hf-training-agents-course": {
+      "short": "HF Agent训练课",
+      "type": "course",
+      "title": "Welcome to the Training Agents course",
+      "url": "https://huggingface.co/learn/training-agents-course/unit0/introduction",
+      "reason": "Hugging Face 官方免费后训练课程，以训练 Agent 为例，讲解监督微调（SFT）、distillation 与强化学习（GRPO）：Unit 1–4 用小模型解 Python 题，Unit 5–6 做多轮数据分析任务。实操在 HF Jobs 云端运行，无需显卡。目前 Unit 0–2 已发布，Unit 3–7 即将推出。",
+      "stage": "adv",
+      "lang": "en",
+      "free": true,
+      "lines": [
+        "eng"
+      ],
+      "branches": [
+        "agent"
+      ],
+      "transfers": [],
+      "check": {
+        "status": "200",
+        "final_url": "https://huggingface.co/learn/training-agents-course/unit0/introduction",
+        "checked_at": "2026-12-10"
       }
     },
     "langgraph": {
