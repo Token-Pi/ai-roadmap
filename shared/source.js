@@ -229,6 +229,7 @@ window.ALP_SOURCE = {
               "karpathy-nanochat",
               "hf-peft",
               "hf-llm-course",
+              "hands-on-modern-rl",
               "illustrated-transformer",
               "cs224n",
               "transformer-explainer"
@@ -1521,6 +1522,28 @@ window.ALP_SOURCE = {
         "status": "200",
         "final_url": "https://huggingface.co/learn/training-agents-course/unit0/introduction",
         "checked_at": "2026-12-10"
+      }
+    },
+    "hands-on-modern-rl": {
+      "short": "现代RL动手教程",
+      "type": "course",
+      "title": "Hands-on Modern RL：现代强化学习动手教程",
+      "url": "https://walkinglabs.github.io/hands-on-modern-rl/preface/introduction",
+      "reason": "WalkingLabs 开源中文教程，先动手、后理论：从价值函数、策略梯度与 Actor-Critic 等经典强化学习讲起，覆盖大模型 RLHF / DPO / PPO / GRPO / RLVR 与 Agentic RL。",
+      "stage": "adv",
+      "lang": "zh",
+      "free": true,
+      "lines": [
+        "model"
+      ],
+      "branches": [
+        "post-train"
+      ],
+      "transfers": [],
+      "check": {
+        "status": "200",
+        "final_url": "https://walkinglabs.github.io/hands-on-modern-rl/preface/introduction",
+        "checked_at": "2026-12-13"
       }
     },
     "langgraph": {
